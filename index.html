@@ -299,10 +299,29 @@ header p {
     animation: starGlow 2s infinite alternate;
 }
 
+/* Golden yellow lights */
+
 .lit .light {
     background: #ffe8a0;
-    box-shadow: 0 0 8px 3px #ffdc73, 0 0 20px 5px rgba(255,202,78,.65);
+    box-shadow: 0 0 8px 3px #ffdc73,
+                0 0 20px 5px rgba(255,202,78,.65);
     animation: twinkle 1.5s infinite alternate;
+}
+
+/* Christmas red lights */
+
+.lit .light:nth-child(3n+2) {
+    background: #ff334f;
+    box-shadow: 0 0 8px 3px #ff334f,
+                0 0 20px 5px rgba(255,51,79,.65);
+}
+
+/* Emerald green lights */
+
+.lit .light:nth-child(3n) {
+    background: #35ff85;
+    box-shadow: 0 0 8px 3px #35ff85,
+                0 0 20px 5px rgba(53,255,133,.65);
 }
 
 .lit .light:nth-child(odd) {
