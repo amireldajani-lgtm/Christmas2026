@@ -571,10 +571,12 @@ footer {
 /* Christmas billiards cover */
 
 .cover-photo {
-    width: min(100%, 900px);
-    margin: 0 auto 32px;
-    border: 1px solid rgba(247, 217, 139, .35);
-    border-radius: 12px;
+    width: 100vw;
+    max-width: none;
+    flex-shrink: 0;
+    margin: -48px 0 32px;
+    border: none;
+    border-radius: 0;
     overflow: hidden;
     box-shadow: 0 15px 45px rgba(0, 0, 0, .35);
     animation: fadeUp 1.2s ease both;
@@ -583,8 +585,15 @@ footer {
 .cover-photo img {
     display: block;
     width: 100%;
-    aspect-ratio: 16 / 9;
+    height: clamp(220px, 35vw, 550px);
     object-fit: cover;
+    object-position: center;
+}
+
+@media (max-width: 480px) {
+    .cover-photo {
+        margin-top: -38px;
+    }
 }
 
 /* Christmas breakfast gallery */
